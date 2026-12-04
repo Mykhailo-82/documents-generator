@@ -1,0 +1,43 @@
+@media print {
+
+  .header,
+  .toolbar,
+  .toast,
+  #home,
+  #form {
+    display: none !important
+  }
+
+  body,
+  body.doc-mode {
+    background: var(--color-white)
+  }
+
+  .layout {
+    max-width: none;
+    padding: 0
+  }
+
+  .sheet-list {
+    padding: 0
+  }
+
+  .sheet {
+    zoom: 1 !important;
+    margin: 0;
+    box-shadow: none;
+    height: 296mm;
+    break-after: page;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact
+  }
+
+  .sheet:last-child {
+    break-after: auto
+  }
+
+  @page {
+    size: A4;
+    margin: 0
+  }
+}

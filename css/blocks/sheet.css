@@ -1,0 +1,35 @@
+.sheet-list {
+  padding: 28px 16px 64px
+}
+
+.sheet {
+  position: relative;
+  width: 210mm;
+  height: 297mm;
+  margin: 0 auto 20px;
+  padding: 20mm 15mm 20mm 25mm;
+  background: var(--color-white);
+  box-shadow: var(--shadow-sheet);
+  overflow: hidden;
+  zoom: var(--sheet-zoom, 1)
+}
+
+.sheet__page-number {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 9mm;
+  text-align: center;
+  font: 9pt var(--font-serif);
+  color: #555
+}
+
+@media(max-width:700px) {
+  .sheet-list {
+    padding: 12px 8px 84px
+  }
+
+  .sheet {
+    margin-bottom: 12px
+  }
+}

@@ -1,0 +1,32 @@
+.signature {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14mm;
+  margin-top: 32pt;
+  break-inside: avoid
+}
+
+.signature__col {
+  display: flex;
+  flex-direction: column;
+  min-height: 34mm
+}
+
+.signature__who {
+  flex: 1;
+  margin-top: 4pt;
+  margin-bottom: 6pt
+}
+
+.signature__line {
+  border-bottom: 1px solid #000;
+  height: 12mm
+}
+
+.signature__caption {
+  display: block;
+  margin-top: 3pt;
+  text-align: center;
+  font-size: 9pt;
+  color: #444
+}

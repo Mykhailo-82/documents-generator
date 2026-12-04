@@ -1,0 +1,89 @@
+.document {
+  font: 12pt/1.45 var(--font-serif);
+  color: #000;
+  hyphens: auto;
+  display: flow-root
+}
+
+.document>:first-child {
+  margin-top: 0
+}
+
+.document h1 {
+  font-size: 14pt;
+  font-weight: 700;
+  text-align: center;
+  margin: 0 0 6pt
+}
+
+.document p {
+  margin: 0 0 11pt;
+  text-align: justify;
+  text-indent: 12.5mm
+}
+
+.document p.c,
+.document p.dl,
+.document p.ni {
+  text-indent: 0
+}
+
+.document p.c {
+  text-align: center;
+  margin-bottom: 18pt
+}
+
+.document p.dl {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20pt
+}
+
+.document .to {
+  width: 50%;
+  margin: 0 0 24pt auto
+}
+
+.document__table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  margin: 16pt 0
+}
+
+.document__table th,
+.document__table td {
+  border: 1px solid #000;
+  padding: 4pt 6pt;
+  font-size: 11pt;
+  overflow-wrap: anywhere;
+  vertical-align: top
+}
+
+.document__table th {
+  text-align: center;
+  font-weight: 700
+}
+
+.document__table td.c {
+  text-align: center
+}
+
+.document__table td.r {
+  text-align: right
+}
+
+.document__totals {
+  margin: 4pt 0 14pt auto;
+  border-collapse: collapse
+}
+
+.document__totals td {
+  padding: 2pt 0 2pt 24pt;
+  text-align: right;
+  white-space: nowrap
+}
+
+.document__totals tr:last-child td {
+  font-weight: 700
+}

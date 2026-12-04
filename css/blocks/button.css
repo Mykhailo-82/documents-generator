@@ -1,0 +1,74 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 500;
+  padding: 9px 16px;
+  border: 1px solid var(--color-accent);
+  background: var(--color-accent);
+  color: var(--color-white);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: background .15s
+}
+
+.button:hover {
+  background: var(--color-accent-hover)
+}
+
+.button--ghost {
+  background: var(--color-white);
+  color: var(--color-accent);
+  border-color: var(--color-field)
+}
+
+.button--ghost:hover {
+  background: var(--color-accent-soft);
+  border-color: var(--color-accent)
+}
+
+.button--icon {
+  padding: 9px 11px;
+  background: transparent;
+  border-color: var(--color-field);
+  color: var(--color-accent)
+}
+
+.button--icon:hover {
+  color: var(--color-danger);
+  border-color: var(--color-danger);
+  background: var(--color-white)
+}
+
+.button:focus-visible {
+  outline: 2px solid var(--color-ink);
+  outline-offset: 2px
+}
+
+.button-bar {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 18px
+}
+
+.button-bar--end {
+  justify-content: flex-end;
+  margin: 22px 0 0
+}
+
+@media(max-width:700px) {
+  .button {
+    min-height: 44px;
+    justify-content: center
+  }
+
+  .button-bar--end .button {
+    width: 100%
+  }
+
+  .button--icon {
+    min-height: 40px;
+    padding: 0 12px
+  }
+}

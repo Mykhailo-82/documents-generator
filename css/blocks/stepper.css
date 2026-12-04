@@ -1,0 +1,23 @@
+.stepper {
+  display: flex;
+  gap: 4px;
+  font-size: 13px;
+  color: var(--color-muted)
+}
+
+.stepper__step {
+  padding: 5px 12px;
+  border-radius: var(--radius-pill)
+}
+
+.stepper__step--active {
+  background: var(--color-accent-soft);
+  color: var(--color-accent);
+  font-weight: 600
+}
+
+@media(max-width:700px) {
+  .stepper {
+    display: none
+  }
+}
