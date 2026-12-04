@@ -8,7 +8,7 @@ function buildTextField(field, value, onChange) {
   if (field.full && tplId === 'tpl-field-text') node.classList.add('field--full');
   const input = node.querySelector('[data-input]');
   input.value = value ?? '';
-  input.type = field.type || 'text';
+  if (input instanceof HTMLInputElement) input.type = field.type || 'text';
   if (field.inputmode) input.inputMode = field.inputmode;
   if (field.placeholder) input.placeholder = field.placeholder;
   input.addEventListener('input', () => onChange(input.value));
